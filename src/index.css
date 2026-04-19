@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #1a1612;
+}
+
+body {
+  overscroll-behavior-y: none;
+  background: #f0eadd;
+}
+
+.font-serif {
+  font-family: 'Fraunces', Georgia, serif;
+  font-feature-settings: "ss01", "ss02";
+  font-variation-settings: "opsz" 40, "SOFT" 50;
+  letter-spacing: -0.02em;
+}
+
+.font-serif-display {
+  font-family: 'Fraunces', Georgia, serif;
+  font-variation-settings: "opsz" 144, "SOFT" 80;
+  letter-spacing: -0.03em;
+}
+
+/* Safe area for iOS */
+.safe-bottom {
+  padding-bottom: max(6rem, calc(env(safe-area-inset-bottom) + 5.5rem));
+}
